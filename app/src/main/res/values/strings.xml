@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LiveQuery</string>
+
+    <string name="back4app_app_id">Os9QGb7XRBSfSXwfNEYts1FyqY86kK757X2yWAkW</string>
+    <string name="back4app_client_key">r5hqRmKKzC7tuO6gPkUnA6hjGAc601Mho4fuk8KK</string>
+    <string name="back4app_server_url">https://parseapi.back4app.com</string>
+    <string name="back4app_livequery_url">wss://livequerydemo.back4app.io</string>
+</resources>
